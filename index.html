@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Services Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>IT Services Portal</h2>
+    <p>Welcome to IT Service Management</p>
+</header>
+
+<div class="container">
+
+<nav>
+    <h3>MENU</h3>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#services">Service Catalog</a>
+    <a href="#tickets">Ticket Management</a>
+    <a href="#requests">Service Requests</a>
+    <a href="#assets">Asset Management</a>
+    <a href="#clients">Client Management</a>
+    <a href="#knowledge">Knowledge Base</a>
+    <a href="#reports">Reports & Analytics</a>
+    <a href="#login">Login / Register</a>
+</nav>
+
+<main>
+
+<section id="dashboard">
+    <h1>Dashboard</h1>
+    <div class="cards">
+        <div class="card">Total Services <h2>06</h2></div>
+        <div class="card">Open Tickets <h2>12</h2></div>
+        <div class="card">Resolved Tickets <h2>25</h2></div>
+        <div class="card">Clients <h2>50</h2></div>
+    </div>
+</section>
+
+<section id="services">
+    <h1>Service Catalog</h1>
+    <div class="card">
+        <h3>Software Installation</h3>
+        <p>Software installation and updates.</p>
+    </div>
+    <div class="card">
+        <h3>Hardware Support</h3>
+        <p>Computer and printer maintenance.</p>
+    </div>
+    <div class="card">
+        <h3>Network Support</h3>
+        <p>Internet and network troubleshooting.</p>
+    </div>
+</section>
+
+<section id="tickets">
+    <h1>Ticket Management</h1>
+    <table>
+        <tr>
+            <th>Ticket ID</th>
+            <th>Issue</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Network Problem</td>
+            <td>Pending</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Software Installation</td>
+            <td>Completed</td>
+        </tr>
+    </table>
+</section>
+
+<section id="requests">
+    <h1>Service Requests</h1>
+    <form>
+        <label>Name</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Service Type</label>
+        <select>
+            <option>Software Installation</option>
+            <option>Hardware Support</option>
+            <option>Network Support</option>
+            <option>Technical Support</option>
+        </select>
+
+        <label>Description</label>
+        <textarea placeholder="Enter your issue"></textarea>
+
+        <button type="button" onclick="alert('Request submitted successfully!')">
+            Submit Request
+        </button>
+    </form>
+</section>
+
+<section id="assets">
+    <h1>Asset Management</h1>
+    <p>Computer - Available</p>
+    <p>Printer - Available</p>
+    <p>Laptop - Assigned</p>
+</section>
+
+<section id="clients">
+    <h1>Client Management</h1>
+    <p>Manage client profiles and contact information.</p>
+</section>
+
+<section id="knowledge">
+    <h1>Knowledge Base</h1>
+    <h3>Frequently Asked Questions</h3>
+    <p>How to create a support ticket?</p>
+    <p>How to request software installation?</p>
+</section>
+
+<section id="reports">
+    <h1>Reports & Analytics</h1>
+    <p>Total Tickets: 37</p>
+    <p>Resolved Tickets: 25</p>
+    <p>Pending Tickets: 12</p>
+</section>
+
+<section id="login">
+    <h1>Login / Register</h1>
+    <form>
+        <label>Email</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password">
+
+        <button type="button" onclick="alert('Demo login')">Login</button>
+    </form>
+</section>
+
+</main>
+</div>
+
+<footer>
+    <p>IT Services Portal | 2026</p>
+</footer>
+
+</body>
+</html>
